@@ -1,0 +1,11 @@
+{
+  "name": "web-tester-playwright",
+  "version": "1.0.0",
+  "description": "Automated website testing using Playwright MCP",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.0.0"
+  }
+}
